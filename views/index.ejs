@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<%- include('partials/header.ejs') %>
+<body>
+    <div class="container">
+        <div class="heading">
+            <h1>Insert Your Message</h1>
+            <p>Tempat untuk menghina polisi dan pemerintah.</p>
+        </div>
+
+        <div>
+            <form action="/submit" method="post">
+                <label>Username:</label>
+                <input type="text" name="name" required>
+
+                <label>Email (sarcasm):</label>
+                <input type="email" name="email">
+
+                <label>Komentar (whatever u feel):</label>
+                <textarea name="comment" rows="4"></textarea>
+
+                <button type="submit">Kirim Komentar</button>
+            </form>
+        </div>
+    </div>
+        
+    <%- include('partials/footer.ejs') %>
+    
+</body>
+</html>

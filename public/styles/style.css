@@ -1,0 +1,163 @@
+/* Styling umum */
+ * {
+    margin: 0;
+    padding: 0;
+ }
+
+.container {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f3f4f6;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    min-height: 100vh;
+}
+
+
+@media screen and (max-width: 550px) {
+    .container {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: #f3f4f6;
+        display: block;
+    }
+
+    .heading {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+}
+
+/* Container form */
+form {
+  background: #ffffff;
+  padding: 50px;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 400px;
+  
+}
+
+/* Label */
+form label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #374151;
+  font-size: 14px;
+}
+
+/* Input dan textarea */
+form input, 
+form textarea {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 18px;
+  margin-right: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  background: #f9fafb;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+form input:focus, 
+form textarea:focus {
+  border-color: #3b82f6;
+  outline: none;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(59,130,246,0.2);
+}
+
+/* Tombol */
+form button {
+  width: 100%;
+  padding: 12px;
+  background: #3b82f6;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+form button:hover {
+  background: #2563eb;
+  transform: translateY(-2px);
+}
+
+form button:active {
+  transform: translateY(0);
+}
+
+.footer {
+  background: #1f2937; /* abu gelap elegan */
+  color: #f9fafb;
+  padding: 40px 20px 20px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.footer h3, .footer h4 {
+  margin-bottom: 12px;
+  color: #ffffff;
+}
+
+.footer-about p {
+  font-size: 14px;
+  color: #d1d5db;
+  line-height: 1.5;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 8px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #9ca3af;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: #3b82f6; /* biru hover */
+}
+
+.footer-social .social-icons {
+  display: flex;
+  gap: 12px;
+}
+
+.footer-social img {
+  width: 22px;
+  height: 22px;
+  filter: invert(80%);
+  transition: transform 0.3s, filter 0.3s;
+}
+
+.footer-social img:hover {
+  filter: invert(100%) sepia(100%) hue-rotate(200deg);
+  transform: scale(1.1);
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 25px;
+  border-top: 1px solid #374151;
+  padding-top: 15px;
+  font-size: 13px;
+  color: #9ca3af;
+}

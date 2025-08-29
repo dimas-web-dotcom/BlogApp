@@ -1,0 +1,106 @@
+body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f3f4f6;
+      margin: 0;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #1f2937;
+      margin-bottom: 30px;
+    }
+
+    /* Grid container */
+    .messages {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 15px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    /* Card pesan */
+    .message-card {
+      background: #ffffff;
+      padding: 15px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .message-header {
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: #111827;
+      font-size: 15px;
+    }
+
+    .message-email {
+      font-size: 12px;
+      color: #6b7280;
+      margin-bottom: 8px;
+    }
+
+    .message-text {
+      color: #374151;
+      font-size: 14px;
+      line-height: 1.4;
+    }
+
+    /* Tombol Delete */
+.message-delete button {
+  background-color: #ef4444; /* merah */
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.message-delete button:hover {
+  background-color: #dc2626; /* merah lebih gelap */
+  transform: translateY(-2px);
+}
+
+.message-delete button:active {
+  transform: translateY(0);
+}
+
+/* Tombol Back */
+button a {
+  text-decoration: none;
+  color: white;
+  display: block;
+  padding: 10px 18px;
+}
+
+button[type="button"] {
+  background-color: #3b82f6; /* biru */
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.3s ease, transform 0.2s ease;
+  margin-top: 20px;
+}
+
+button[type="button"]:hover {
+  background-color: #2563eb; /* biru gelap */
+  transform: translateY(-2px);
+}
+
+button[type="button"]:active {
+  transform: translateY(0);
+}
+
+.buttonBack {
+    display: flex;
+    justify-content: center;
+}

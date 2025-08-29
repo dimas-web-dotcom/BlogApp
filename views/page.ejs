@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pesan Pengunjung</title>
+    <link rel="stylesheet" href="/styles/page.css">
+</head>
+
+<body>
+    <h1>Pesan Pengunjung</h1>
+
+  
+    <div class="messages">
+    <% if(locals.arrayData) { %>
+        <% arrayData.forEach(data => { %> 
+                <div class="message-card">
+                    <div class="message-header">
+                        <%= data.Name %>
+                    </div>
+                    <div class="message-email">
+                        <i><%= data.Email %></i>
+                    </div>
+                    <div class="message-text">
+                        <p><%= data.Msg %></p>
+                    </div>
+                    <div class="message-delete">
+                        <form action="/delete/<%= data.Id  %>" method="post">
+                            <button type="submit">Delete</button>
+                        </form>
+                    </div>
+                </div>
+        <% }); %> 
+                <% } else { %>
+                    <p>Belum ada Pesan</p>
+                <% } %>
+    </div>
+    
+    <div class="buttonBack">
+        <button type="button">
+            <a href="/">Back</a>
+        </button>
+    </div>
+
+
+
+</body>
+</html>
